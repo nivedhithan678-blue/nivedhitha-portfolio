@@ -1,0 +1,6 @@
+{
+  "name": "AI & ML Student Portfolio",
+  "description": "A modern full-stack personal portfolio website for an Artificial Intelligence and Machine Learning student, built with Express, MongoDB, and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
