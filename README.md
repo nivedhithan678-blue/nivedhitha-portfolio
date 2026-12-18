@@ -1,3 +1,141 @@
+# Nivedhitha N – AI & Machine Learning Student Portfolio
+
+Welcome to my personal portfolio! I'm **Nivedhitha N**, a second-year B.E. Artificial Intelligence and Machine Learning student at Rajalakshmi Engineering College, Chennai.
+
+This portfolio showcases my academic journey, programming practice, coursework, achievements, certifications and interests in Artificial Intelligence and Software Development.
+
+🌐 **Live Portfolio:** (https://ai-ml-student-portfolio-2.ai.studio/)
+
+💼 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/nivedhitha-n-656861389/)
+
+💻 **GitHub:** [My GitHub Profile](https://github.com/nivedhithan678-blue/nivedhitha-portfolio)
+
+---
+
+## About Me
+
+- 🎓 Second-year B.E. Artificial Intelligence and Machine Learning student.
+- 🏫 Rajalakshmi Engineering College, Chennai.
+- 📊 Current CGPA: 8.89/10.
+- 💡 Interested in Artificial Intelligence, Machine Learning, Data Science and Software Development.
+- 🌱 Continuously learning programming and improving my problem-solving skills.
+
+## Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- C
+
+**Computer Science Fundamentals**
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Design and Analysis of Algorithms
+- Database Management Systems
+
+**Database**
+- SQL
+- MySQL
+
+**Currently Exploring**
+- Artificial Intelligence
+- Machine Learning
+- Python for Data Science
+- Web Development
+
+## Academic Coursework & GitHub Repositories
+
+Some of my academic practice and coursework repositories:
+
+| Repository | Description |
+|---|---|
+| Python & Data Science | Python exercises from NPTEL preparation |
+| Design and Analysis of Algorithms | Greedy Method, Divide and Conquer, Dynamic Programming and Complexity Analysis |
+| Competitive Programming | Programming practice and problem-solving exercises |
+| Artificial Intelligence | Academic assignments and lab exercises |
+
+## Achievements & Certifications
+
+### Hackathons
+- **Phoenix Hacks 1.0** – Finalist, Health & Well-Being Track.
+- **Bharatiya Antariksh Hackathon 2026** – Participant.
+- **K! Hacks 3.0** – Participant.
+
+### Certifications
+- **Kaggle** – Python Certificate.
+- **Bharatiya Antariksh Hackathon 2026** – Participation Certificate.
+- **K! Hacks 3.0** – Participation Certificate.
+
+Visit my LinkedIn profile for certificates and achievement proofs.
+
+## Portfolio Features
+
+- Modern, responsive dark-themed design.
+- Personal introduction and education details.
+- Technical skills and learning interests.
+- Academic coursework and GitHub repositories.
+- Achievements and certifications.
+- Contact section for collaboration and internship enquiries.
+
+## Technologies Used
+
+- React
+- TypeScript
+- Node.js
+- Express.js
+- MongoDB
+- CSS
+
+## Running Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_LINK
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd YOUR_PROJECT_FOLDER
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure the required environment variables in a `.env` file using `.env.example`.
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open the local URL shown in your terminal.
+
+**Note:** MongoDB and Gmail contact functionality require the appropriate backend configuration and environment variables.
+
+## Contact
+
+**Nivedhitha N**
+
+📍 Chengalpattu, Tamil Nadu, India
+
+📧 Email: nivedhitha.n.678@gmail.com
+
+💼 LinkedIn: (https://www.linkedin.com/in/nivedhitha-n-656861389/)
+
+---
+
+⭐ Thank you for visiting my portfolio!
+
+
+
+
+
 # AI & Machine Learning Student Portfolio (Full-Stack)
 
 A clean, modern, beginner-friendly personal portfolio website built for an Artificial Intelligence & Machine Learning student. It pairs a responsive dark-navy UI with a real **Node.js + Express.js** backend and **MongoDB** database.
